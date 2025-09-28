@@ -1,0 +1,86 @@
+{
+  "name": "Material You Theme",
+  "description": "A theme inspired by Google's Material You design language.",
+  "authors": [
+    {
+      "name": "Jules"
+    }
+  ],
+  "spec": 2,
+  "background": {
+    "url": "https://i.imgur.com/example.png",
+    "blur": 0,
+    "alpha": 0.2
+  },
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": ["#f0f0f0", "#1c1c1e"],
+    "BACKGROUND_SECONDARY": ["#e0e0e0", "#2c2c2e"],
+    "BACKGROUND_SECONDARY_ALT": ["#d0d0d0", "#3a3a3c"],
+    "BACKGROUND_TERTIARY": ["#c0c0c0", "#48484a"],
+    "BACKGROUND_ACCENT": ["#7e57c2", "#7e57c2"],
+    "BACKGROUND_FLOATING": ["#ffffff", "#2c2c2e"],
+    "BACKGROUND_MENTIONED": ["#e8eaf6", "#3949ab"],
+    "BACKGROUND_MOBILE_PRIMARY": ["#f0f0f0", "#1c1c1e"],
+    "BACKGROUND_MOBILE_SECONDARY": ["#e0e0e0", "#2c2c2e"],
+    "BACKGROUND_MODIFIER_ACCENT": ["#e8eaf6", "#3949ab"],
+    "BACKGROUND_MODIFIER_ACTIVE": ["#d1c4e9", "#5e35b1"],
+    "BACKGROUND_MODIFIER_HOVER": ["#e0e0e0", "#3a3a3c"],
+    "BACKGROUND_MODIFIER_SELECTED": ["#b39ddb", "#673ab7"],
+    "CHANNEL_ICON": ["#673ab7", "#9fa8da"],
+    "CHANNELS_DEFAULT": ["#5c6bc0", "#c5cae9"],
+    "HEADER_PRIMARY": ["#212121", "#ffffff"],
+    "HEADER_SECONDARY": ["#616161", "#b0bec5"],
+    "INTERACTIVE_ACTIVE": ["#3f51b5", "#e8eaf6"],
+    "INTERACTIVE_HOVER": ["#5c6bc0", "#c5cae9"],
+    "INTERACTIVE_MUTED": ["#9fa8da", "#7986cb"],
+    "INTERACTIVE_NORMAL": ["#303f9f", "#e8eaf6"],
+    "INPUT_BACKGROUND": ["#e0e0e0", "#2c2c2e"],
+    "TEXT_DANGER": ["#d32f2f", "#ef9a9a"],
+    "TEXT_LINK": ["#3d5afe", "#8c9eff"],
+    "TEXT_MUTED": ["#757575", "#9e9e9e"],
+    "TEXT_NORMAL": ["#212121", "#ffffff"],
+    "TEXT_POSITIVE": ["#388e3c", "#a5d6a7"]
+  },
+  "rawColors": {
+    "PRIMARY_100": "#3f51b5",
+    "PRIMARY_200": "#5c6bc0",
+    "PRIMARY_300": "#7986cb",
+    "PRIMARY_400": "#9fa8da",
+    "PRIMARY_500": "#c5cae9",
+    "PRIMARY_600": "#1a237e",
+    "PRIMARY_700": "#283593",
+    "PRIMARY_800": "#303f9f",
+    "BRAND_260": "#5e35b1",
+    "BRAND_360": "#673ab7",
+    "BRAND_500": "#7e57c2",
+    "WHITE_500": "#ffffff",
+    "BLACK_500": "#000000",
+    "GREEN_360": "#4caf50",
+    "RED_400": "#f44336",
+    "YELLOW_300": "#ffeb3b"
+  },
+  "plus": {
+    "version": "0",
+    "customOverlays": true,
+    "mentionLineColor": "#ffab00",
+    "icons": {
+      "ic_close_24px": "#616161",
+      "ic_radio_circle_checked": "#3f51b5",
+      "ic_radio_circle_checked__overlay": "#ffffff",
+      "ic_radio_square_24px": "#3f51b5",
+      "ic_radio_square_checked_24px": "#3f51b5",
+      "ic_radio_square_checked_24px__overlay": "#ffffff",
+      "ic_selection_checked_24px": "#3f51b5",
+      "ic_selection_checked_24px__overlay": "#ffffff",
+      "img_guild_folder": "#7e57c2",
+      "StatusMobileOnline": "#4caf50",
+      "StatusIdle": "#ffeb3b",
+      "StatusDND": "#f44336",
+      "StatusOffline": "#9e9e9e",
+      "StatusOnline": "#4caf50",
+      "StatusStreaming": "#7e57c2",
+      "SettingsIcon": "#616161",
+      "ReactionIcon": "#616161"
+    }
+  }
+}
